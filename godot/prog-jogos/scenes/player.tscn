@@ -5,9 +5,10 @@
 [ext_resource type="Script" uid="uid://c7w0ea5ty3wgs" path="res://scripts/Camera.cs" id="3_camera"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_player"]
-size = Vector2(64, 64)
+size = Vector2(56, 54)
 
 [node name="player" type="CharacterBody2D" unique_id=640426988 groups=["player"]]
+position = Vector2(1, 3)
 script = ExtResource("2_g2els")
 metadata/_edit_group_ = true
 
@@ -17,7 +18,7 @@ scale = Vector2(0.53125, 0.53125)
 texture = ExtResource("1_g2els")
 
 [node name="collision" type="CollisionShape2D" parent="." unique_id=1882979999]
-position = Vector2(-30, -30)
+position = Vector2(-26, -35)
 shape = SubResource("RectangleShape2D_player")
 
 [node name="camera" type="Camera2D" parent="." unique_id=1652613470]

@@ -1,6 +1,6 @@
 Dimensão : 2D
 Genêro do jogo : plataforma, metroidvania 
-
+Cor base: #FFD700 (ouro, dourado)
 
 ClockHell é um jogo Metroidvânia 2D no estilo Steampunk, onde o objetivo principal é matar robôs e mutantes criados e controlados por algo maior.
 
