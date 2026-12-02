@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 349,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -33,10 +33,6 @@
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Player.cs",
@@ -46,8 +42,7 @@
               "RelativeToolTip": "scripts\\Player.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAuwBQAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-17T03:11:49.562Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-17T03:11:49.562Z"
             },
             {
               "$type": "Document",
@@ -59,8 +54,11 @@
               "RelativeToolTip": "scripts\\Camera.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-17T18:01:45.577Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-17T18:01:45.577Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             }
           ]
         }

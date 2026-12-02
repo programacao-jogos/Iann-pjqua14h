@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\aluno\\Documents\\development\\progJogos\\qua14h\\iann\\godot\\prog-jogos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7410EC0F-FB60-45D5-8681-6FCC540B6AB8}|progJogosCsharpQua16h.csproj|c:\\users\\aluno\\documents\\development\\progjogos\\qua14h\\iann\\godot\\prog-jogos\\scripts\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7410EC0F-FB60-45D5-8681-6FCC540B6AB8}|progJogosCsharpQua16h.csproj|solutionrelative:scripts\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7410EC0F-FB60-45D5-8681-6FCC540B6AB8}|progJogosCsharpQua16h.csproj|c:\\users\\aluno\\documents\\development\\progjogos\\qua14h\\iann\\godot\\prog-jogos\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7410EC0F-FB60-45D5-8681-6FCC540B6AB8}|progJogosCsharpQua16h.csproj|solutionrelative:scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7410EC0F-FB60-45D5-8681-6FCC540B6AB8}|progJogosCsharpQua16h.csproj|c:\\users\\aluno\\documents\\development\\progjogos\\qua14h\\iann\\godot\\prog-jogos\\scripts\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7410EC0F-FB60-45D5-8681-6FCC540B6AB8}|progJogosCsharpQua16h.csproj|solutionrelative:scripts\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 349,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -33,25 +33,20 @@
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Player.cs",
               "DocumentMoniker": "C:\\Users\\aluno\\Documents\\development\\progJogos\\qua14h\\iann\\godot\\prog-jogos\\scripts\\Player.cs",
               "RelativeDocumentMoniker": "scripts\\Player.cs",
               "ToolTip": "C:\\Users\\aluno\\Documents\\development\\progJogos\\qua14h\\iann\\godot\\prog-jogos\\scripts\\Player.cs",
               "RelativeToolTip": "scripts\\Player.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBQAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-17T03:11:49.562Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-17T03:11:49.562Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Camera.cs",
               "DocumentMoniker": "C:\\Users\\aluno\\Documents\\development\\progJogos\\qua14h\\iann\\godot\\prog-jogos\\scripts\\Camera.cs",
               "RelativeDocumentMoniker": "scripts\\Camera.cs",
@@ -59,8 +54,11 @@
               "RelativeToolTip": "scripts\\Camera.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-17T18:01:45.577Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-17T18:01:45.577Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             }
           ]
         }
