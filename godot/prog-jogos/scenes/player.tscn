@@ -13,12 +13,12 @@ script = ExtResource("2_g2els")
 metadata/_edit_group_ = true
 
 [node name="sprite" type="Sprite2D" parent="." unique_id=817925288]
-position = Vector2(-25.28125, -34.21875)
-scale = Vector2(0.625625, 0.61562496)
+position = Vector2(-24.074062, -34.74844)
+scale = Vector2(1.3364192, 1.2811849)
 texture = ExtResource("2_qhqgy")
 
 [node name="collision" type="CollisionShape2D" parent="." unique_id=1882979999]
-position = Vector2(-25, -34)
+position = Vector2(-24, -36)
 shape = SubResource("CircleShape2D_qhqgy")
 
 [node name="camera" type="Camera2D" parent="." unique_id=1652613470]
